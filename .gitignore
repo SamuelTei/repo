@@ -1,0 +1,30 @@
+# .gitignore para projetos Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.eggs/
+.pytest_cache/
+.coverage
+coverage.xml
+*.cover
+htmlcov/
+.env
+.venv/
+venv/
+ENV/
+env/
+.Python
+build/
+dist/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# VS Code
+.vscode/
+
+# MacOS
+.DS_Store
