@@ -1,0 +1,9 @@
+# Virtual environment
+.venv/
+
+# SQLite DB
+finance.db
+
+# Python cache
+__pycache__/
+*.pyc
